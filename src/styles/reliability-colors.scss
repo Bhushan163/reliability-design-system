@@ -1,0 +1,498 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+  font-family: "Poppins", sans-serif;
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+
+$gray-light: #f5f5f5;
+$gray-default: #c6c6c6;
+$gray-dark: #8d8d8d;
+$gray-darker: #4d4d4d;
+$green-dark: #037f52;
+$green-default: #00a167;
+$green-light: #e2feee;
+$red-dark: #ab1313;
+$red-default: #c62828;
+$red-light: #ffe8eb;
+$orange-dark: #c15701;
+$orange-default: #ed6c02;
+$orange-light: #fff2d9;
+$blue-dark: #0248c1;
+$blue-default: #0059f4;
+$blue-light: #e1f2ff;
+$rxo-black: #000000;
+$rxo-white: #ffffff;
+$rxo-green: #00f49c;
+$platinum-default: #58679d;
+$bronze-default: #7d5300;
+$gold-default: #d6ba00;
+$silver-deafult: #bababa;
+$gold-dark: #887602;
+$silver-dark: #8d8d8d;
+$text-gray: #4d4d4d;
+$icon-gray: #8d8d8d;
+$border-gray: #c6c6c6;
+$bg-gray: #c6c6c6;
+$bg-gray-light: #f5f5f5;
+$text-error: #ab1313;
+$icon-error: #c62828;
+$border-error: #c62828;
+$bg-error: #c62828;
+$bg-error-light: #ffe8eb;
+$text-warning: #c15701;
+$icon-warning: #ed6c02;
+$border-warning: #ed6c02;
+$bg-warning: #ed6c02;
+$bg-warning-light: #fff2d9;
+$text-success: #037f52;
+$icon-success: #00a167;
+$border-success: #00a167;
+$bg-success: #00a167;
+$bg-success-light: #e2feee;
+$text-info: #0248c1;
+$icon-info: #0059f4;
+$border-info: #0059f4;
+$bg-info: #0059f4;
+$bg-info-light: #e1f2ff;
+$platinum-bg: #58679d;
+$platinum-text: #58679d;
+$bronze-bg: #7d5300;
+$bronze-text: #7d5300;
+$gold-bg: #d6ba00;
+$gold-text: #887602;
+$silver-bg: #bababa;
+$silver-text: #8d8d8d;
+$text-disabled: #8d8d8d;
+$gray-light: #f5f5f5;
+$gray-default: #c6c6c6;
+$gray-dark: #8d8d8d;
+$gray-darker: #4d4d4d;
+$green-dark: #037f52;
+$green-default: #00a167;
+$green-light: #e2feee;
+$red-dark: #ab1313;
+$red-default: #c62828;
+$red-light: #ffe8eb;
+$orange-dark: #c15701;
+$orange-default: #ed6c02;
+$orange-light: #fff2d9;
+$blue-dark: #0248c1;
+$blue-default: #0059f4;
+$blue-light: #e1f2ff;
+$rxo-black: #000000;
+$rxo-white: #ffffff;
+$rxo-green: #00f49c;
+$platinum-default: #58679d;
+$bronze-default: #7d5300;
+$gold-default: #d6ba00;
+$silver-deafult: #bababa;
+$gold-dark: #887602;
+$silver-dark: #8d8d8d;
+$text-gray: #4d4d4d;
+$icon-gray: #8d8d8d;
+$border-gray: #c6c6c6;
+$bg-gray: #c6c6c6;
+$bg-gray-light: #f5f5f5;
+$text-error: #ab1313;
+$icon-error: #c62828;
+$border-error: #c62828;
+$bg-error: #c62828;
+$bg-error-light: #ffe8eb;
+$text-warning: #c15701;
+$icon-warning: #ed6c02;
+$border-warning: #ed6c02;
+$bg-warning: #ed6c02;
+$bg-warning-light: #fff2d9;
+$text-success: #037f52;
+$icon-success: #00a167;
+$border-success: #00a167;
+$bg-success: #00a167;
+$bg-success-light: #e2feee;
+$text-info: #0248c1;
+$icon-info: #0059f4;
+$border-info: #0059f4;
+$bg-info: #0059f4;
+$bg-info-light: #e1f2ff;
+$platinum-bg: #58679d;
+$platinum-text: #58679d;
+$bronze-bg: #7d5300;
+$bronze-text: #7d5300;
+$gold-bg: #d6ba00;
+$gold-text: #887602;
+$silver-bg: #bababa;
+$silver-text: #8d8d8d;
+$text-disabled: #8d8d8d;
+
+
+
+
+
+.heading-heading-3xl {
+  font-family: 'Poppins';
+  font-weight: Bold;
+  font-size: 36px;
+  letter-spacing: -0.5400000214576721px;
+}
+
+.heading-heading-xl {
+  font-family: 'Poppins';
+  font-weight: Bold;
+  font-size: 28px;
+  letter-spacing: -0.30000001192092896px;
+}
+
+.heading-heading-xl {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 24px;
+  letter-spacing: -0.20000000298023224px;
+}
+
+.heading-heading-lg {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 20px;
+  letter-spacing: -0.20000000298023224px;
+}
+
+.heading-heading-md {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.heading-heading-sm {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.body-regular-body-rg {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 16px;
+  letter-spacing: 0px;
+}
+
+.body-regular-boy-rg-underline {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 16px;
+  letter-spacing: 0px;
+}
+
+.body-regular-body-rg-medium {
+  font-family: 'Poppins';
+  font-weight: Medium;
+  font-size: 16px;
+  letter-spacing: 0px;
+}
+
+.body-regular-body-rg-semibold {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 16px;
+  letter-spacing: 0px;
+}
+
+.body-medium-body-md {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.body-medium-body-md-underline {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.body-medium-body-md-medium {
+  font-family: 'Poppins';
+  font-weight: Medium;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.body-medium-body-md-semibold {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.body-medium-body-md-medium-underline {
+  font-family: 'Poppins';
+  font-weight: Medium;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.body-medium-body-md-semibold-underline {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 14px;
+  letter-spacing: -2.75%;
+}
+
+.body-small-body-sm {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.body-small-body-sm-underline {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.body-small-body-sm-medium {
+  font-family: 'Poppins';
+  font-weight: Medium;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.body-small-body-sm-semibold {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 12px;
+  letter-spacing: 0%;
+}
+
+.body-small-body-sm-medium-underline {
+  font-family: 'Poppins';
+  font-weight: Medium;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.body-x-small-body-xs {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 11px;
+  letter-spacing: 0%;
+}
+
+.body-x-small-body-xs-semibold {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 11px;
+  letter-spacing: 0%;
+}
+
+.body-2x-small-body-2xs {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 10px;
+  letter-spacing: 0%;
+}
+
+.body-2x-small-body-2xs-semibold {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 10px;
+  letter-spacing: 0%;
+}
+
+.page-heading-page-title {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 24px;
+  letter-spacing: -0.20000000298023224px;
+}
+
+.page-heading-section-heading {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 20px;
+  letter-spacing: -0.20000000298023224px;
+}
+
+.page-heading-subheading--rg {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 16px;
+  letter-spacing: 0px;
+}
+
+.page-heading-subheading-sm {
+  font-family: 'Poppins';
+  font-weight: SemiBold;
+  font-size: 12px;
+  letter-spacing: 0%;
+}
+
+.paragraph-para-rg {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 16px;
+  letter-spacing: 0px;
+}
+
+.paragraph-para-sm {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.paragraph-para-xs {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 11px;
+  letter-spacing: 0%;
+}
+
+.paragraph-para-2xs {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 10px;
+  letter-spacing: 0%;
+}
+
+.label-label-rg {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.label-label-sm {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 12px;
+  letter-spacing: 0px;
+}
+
+.label-label-xs {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 11px;
+  letter-spacing: 0%;
+}
+
+.label-label-2xs {
+  font-family: 'Poppins';
+  font-weight: Regular;
+  font-size: 10px;
+  letter-spacing: 0%;
+}
+

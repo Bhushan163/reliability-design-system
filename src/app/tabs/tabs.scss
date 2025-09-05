@@ -1,0 +1,44 @@
+@use '../../styles/reliability-colors' as *;
+
+.tabs-container {
+  position: relative;
+  display: block;
+  border-bottom: 1px solid #ddd;
+  font-family: "Poppins", sans-serif;
+}
+
+.tabs {
+  display: flex;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  cursor: pointer;
+  font-weight: 500;
+  
+}
+
+.tab.active {
+  font-weight: bold;
+}
+
+.count {
+  background: #444;
+  color: #fff;
+  border-radius: 50%;
+  padding: 2px 6px;
+  margin-left: 6px;
+  font-size: 12px;
+}
+
+.tab-underline {
+  position: absolute;
+  bottom: 0;
+  height: 3px;
+  background: teal;
+  transition: left 0.3s ease, width 0.3s ease;
+}
+
+

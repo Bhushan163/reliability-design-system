@@ -1,0 +1,62 @@
+@use '../../styles/reliability-colors' as *;
+
+.radio-button {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: $rxo-black;
+
+  input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid $rxo-black;
+    border-radius: 50%;
+    margin-right: 8px;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+
+    &:checked {
+      border: 2px solid $rxo-black;
+    }
+
+    &:checked::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 8px;
+      height: 8px;
+      background: #000;
+      border-radius: 50%;
+    }
+
+    &:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.3);
+    }
+
+    &:disabled {
+      border: 2px solid $icon-gray;
+      background: $rxo-white;
+      cursor: not-allowed;
+    }
+
+    &:disabled + label {
+      color: $text-disabled;
+      cursor: not-allowed;
+    }
+
+    &.error {
+      border-color: $icon-error; // red
+    }
+
+    &.error:checked::after {
+      background: $icon-error;
+    }
+  }
+}

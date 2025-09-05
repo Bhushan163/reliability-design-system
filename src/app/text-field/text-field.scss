@@ -1,0 +1,75 @@
+@use '../../styles/reliability-colors' as *;
+
+.text-field {
+  display: flex;
+  flex-direction: column;
+  font-family:"Poppins", sans-serif;
+
+  .input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 1px solid $rxo-black;
+    border-radius: 6px;
+    padding: 8px 12px;
+    transition: border 0.2s ease;
+
+    &.focused {
+      border: 2px solid $rxo-black;
+    }
+
+    input {
+      border: none;
+      outline: none;
+      flex: 1;
+      font-size: 16px;
+      padding: 6px;
+      background: transparent;
+      color: $rxo-black;
+
+      &::placeholder {
+        color: $icon-gray;
+      }
+    }
+
+    .icon {
+      font-size: 16px;
+      color: $icon-gray;
+
+      &.left {
+        margin-right: 8px;
+      }
+
+      &.right {
+        margin-left: 8px;
+      }
+    }
+
+    .floating-label {
+      position: absolute;
+      top: 50%;
+      left: 40px; // leaves space for left icon
+      transform: translateY(-50%);
+      font-size: 16px;
+      color: $icon-gray;
+      pointer-events: none;
+      transition: all 0.2s ease;
+    }
+
+    &.focused .floating-label,
+    &.focused input:not(:placeholder-shown) ~ .floating-label {
+      top: -2px;
+      left: 12px;
+      font-size: 12px;
+      color: $rxo-black;
+      background: $rxo-white;
+      padding: 0 4px;
+    }
+  }
+
+  .supporting-text {
+    font-size: 12px;
+    margin-top: 4px;
+    color: $text-disabled;
+  }
+}

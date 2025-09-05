@@ -1,0 +1,107 @@
+@use '../../styles/reliability-colors' as *;
+
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 8px;
+
+  input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .checkmark {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid $rxo-black;
+    border-radius: 2px;
+    background-color: $rxo-white;
+    border-radius: 4px;
+    position: relative;
+    transition: all 0.2s ease;
+
+    &::after {
+      content: '';
+      position: absolute;
+      display: none;
+    }
+  }
+
+  /* Checked State */
+  input:checked ~ .checkmark {
+    border-color: $rxo-black;
+    background-color: $rxo-black;
+
+    &::after {
+      display: block;
+      left: 5px;
+      top: 1px;
+      width: 4px;
+      height: 10px;
+      border: solid $rxo-white;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+  }
+
+  /* Indeterminate State */
+  input:indeterminate ~ .checkmark {
+    border-color: $rxo-black;
+    background-color: $rxo-black;
+
+    &::after {
+      display: block;
+      top: 8px;
+      left: 4px;
+      width: 10px;
+      height: 2px;
+      background-color: $rxo-white;
+      border: none;
+      transform: none;
+    }
+  }
+
+  /* Focus State */
+  input:focus ~ .checkmark {
+    outline: 2px solid $rxo-black;
+    outline-offset: 2px;
+  }
+
+  /* Disabled State */
+  &.disabled {
+    cursor: not-allowed;
+    color: $text-disabled;
+
+    .checkmark {
+      border-color: $gray-default;
+      background-color: $gray-light;
+    }
+    input:checked ~ .checkmark {
+      background-color: $gray-default;
+      border-color: $gray-default;
+    }
+  }
+
+  /* Error State */
+  &.error {
+    .checkmark {
+      border-color: $border-error;
+    }
+    input:checked ~ .checkmark {
+      background-color: $icon-error;
+      border-color: $border-error;
+    }
+    input:indeterminate ~ .checkmark {
+      background-color: $icon-error;
+      border-color: $border-error;
+    }
+  }
+
+  .label-text {
+    @extend .body-medium-body-md;
+    color: $text-gray;
+  }
+}

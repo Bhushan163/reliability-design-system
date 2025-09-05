@@ -1,0 +1,20 @@
+<div class="tabs-container">
+  <div class="tabs">
+    <div
+      class="tab"
+      *ngFor="let tab of tabs; let i = index"
+      [class.active]="i === activeIndex"
+      (click)="selectTab(i)"
+    >
+      {{ tab.label }}
+      <span class="count">{{ tab.count }}</span>
+    </div>
+  </div>
+
+  <!-- underline -->
+  <div
+    class="tab-underline"
+    [style.left.%]="activeIndex * (100 / tabs.length)"
+    [style.width.%]="100 / tabs.length"
+  ></div>
+</div>

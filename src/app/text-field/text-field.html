@@ -1,0 +1,24 @@
+<div class="text-field">
+  <div class="input-wrapper" [class.focused]="isFocused || value">
+    <!-- Floating Label -->
+    <label class="floating-label">{{ label }}</label>
+
+    <!-- Left Icon -->
+    <!-- <span class="icon left">🔍</span> -->
+
+    <!-- Input Field -->
+    <input
+      [type]="type"
+      [(ngModel)]="value"
+      [placeholder]="isFocused ? '' : placeholder"
+      (focus)="isFocused = true"
+      (blur)="isFocused = !!value"
+    />
+
+    <!-- Right Icon -->
+    <!-- <span class="icon right">🔍</span> -->
+  </div>
+
+  <!-- Supporting Text -->
+  <small class="supporting-text">{{ supportingText }}</small>
+</div>

@@ -1,0 +1,23 @@
+@use '../../styles/reliability-colors' as *;
+
+.primary-button {
+  background-color: $rxo-green;  // design system token
+  color: $rxo-black;              // design system token
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 100px;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: $bg-success; // design system token
+  }
+
+  &:disabled {
+    background-color: $bg-gray;
+    color: $text-disabled;
+    cursor: not-allowed;
+  }
+}
