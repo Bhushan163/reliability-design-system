@@ -7,7 +7,7 @@ import { Component, Input, Output, EventEmitter } from '@angular/core';
   styleUrls: ['./checkbox.scss']
 })
 export class CheckboxComponent {
-  @Input() label: string = '';
+  @Input() label: string = 'Terms and Conditions';
   @Input() checked: boolean = false;
   @Input() disabled: boolean = false;
   @Output() checkedChange = new EventEmitter<boolean>();

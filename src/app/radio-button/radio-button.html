@@ -1,11 +1,23 @@
-<label class="radio-button">
-  <input
-    type="radio"
-    [name]="name"
-    [value]="value"
-    [checked]="checked"
-    [disabled]="disabled"
-  />
-  <span class="custom-radio"></span>
-  <span class="body-regular-body-rg">{{ label }}</span>
-</label>
+<div class="radio-group">
+  <label class="radio-button body-regular-body-rg">
+    <input
+      type="radio"
+      name="options"
+      value="option1"
+      [checked]="selectedOption === 'option1'"
+      (change)="selectOption('option1')"
+    />
+    Option 1
+  </label>
+
+  <label class="radio-button body-regular-body-rg">
+    <input
+      type="radio"
+      name="options"
+      value="option2"
+      [checked]="selectedOption === 'option2'"
+      (change)="selectOption('option2')"
+    />
+    Option 2
+  </label>
+</div>

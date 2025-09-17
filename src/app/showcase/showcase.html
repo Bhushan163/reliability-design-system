@@ -1,0 +1,50 @@
+<div class="showcase-container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <ul>
+      <li *ngFor="let comp of components"
+          [class.active]="comp === selectedComponent"
+          (click)="selectComponent(comp)">
+        {{ comp.name }}
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Details -->
+  <main class="details">
+    <!-- Mode toggle -->
+    <div class="mode-toggle">
+      <button (click)="mode='preview'" [class.active]="mode==='preview'">Preview</button>
+      <button (click)="mode='code'" [class.active]="mode==='code'">Code</button>
+    </div>
+<br>
+    <!-- Preview mode -->
+    <div *ngIf="mode==='preview'" class="preview-box">
+      <ng-container *ngComponentOutlet="selectedComponent.component"></ng-container>
+    </div>
+
+    <!-- Code mode -->
+    <div *ngIf="mode==='code'" class="code-box">
+      <!-- Tabs -->
+      <div class="tabs">
+        <button (click)="switchTab('html')" [class.active]="activeTab==='html'">HTML</button>
+        <button (click)="switchTab('ts')" [class.active]="activeTab==='ts'">TS</button>
+        <button (click)="switchTab('scss')" [class.active]="activeTab==='scss'">SCSS</button>
+      </div>
+
+      <!-- Code content -->
+      <pre *ngIf="activeTab==='html'"><code>{{ selectedComponent.code.html }}</code></pre>
+      <pre *ngIf="activeTab==='ts'"><code>{{ selectedComponent.code.ts }}</code></pre>
+      <pre *ngIf="activeTab==='scss'"><code>{{ selectedComponent.code.scss }}</code></pre>
+    </div>
+  </main>
+</div>
+<br>
+<!-- Hidden template to silence NG8113 warnings -->
+<ng-template>
+  <app-primary-button></app-primary-button>
+  <app-checkbox></app-checkbox>
+  <app-radio-button></app-radio-button>
+  <app-tabs></app-tabs>
+  <app-text-field></app-text-field>
+</ng-template>

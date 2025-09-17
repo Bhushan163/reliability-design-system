@@ -1,24 +1,27 @@
-<div class="text-field">
-  <div class="input-wrapper" [class.focused]="isFocused || value">
-    <!-- Floating Label -->
-    <label class="floating-label">{{ label }}</label>
+<div class="text-field-container">
+  <div class="text-field" [class.focused]="isFocused || value">
 
     <!-- Left Icon -->
-    <!-- <span class="icon left">🔍</span> -->
+    <span class="left-icon" *ngIf="leftIcon">{{ leftIcon }}</span>
 
-    <!-- Input Field -->
+    <!-- Input -->
     <input
       [type]="type"
       [(ngModel)]="value"
-      [placeholder]="isFocused ? '' : placeholder"
-      (focus)="isFocused = true"
-      (blur)="isFocused = !!value"
+      (focus)="onFocus()"
+      (blur)="onBlur()"
+      [placeholder]="''"
     />
 
+    <!-- Floating / Inline Label -->
+    <label [class.floated]="isFocused || value">{{ label }}</label>
+
     <!-- Right Icon -->
-    <!-- <span class="icon right">🔍</span> -->
+    <span class="right-icon" *ngIf="rightIcon">{{ rightIcon }}</span>
   </div>
 
   <!-- Supporting Text -->
-  <small class="supporting-text">{{ supportingText }}</small>
+  <div class="helper-text" *ngIf="supportingText">
+    {{ supportingText }}
+  </div>
 </div>

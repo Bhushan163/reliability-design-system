@@ -1,14 +1,17 @@
-import { Component, Input } from '@angular/core';
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-radio-button',
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './radio-button.html',
   styleUrls: ['./radio-button.scss']
 })
 export class RadioButtonComponent {
-  @Input() name: string = '';
-  @Input() value: string = '';
-  @Input() label: string = '';
-  @Input() checked: boolean = false;
-  @Input() disabled: boolean = false;
+  selectedOption: string = 'option1';
+
+  selectOption(option: string) {
+    this.selectedOption = option;
+  }
 }

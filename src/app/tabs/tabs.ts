@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 @Component({
@@ -9,12 +9,15 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['./tabs.scss']
 })
 export class TabsComponent {
-  @Input() tabs: { label: string; count: number }[] = [];
-  @Input() activeIndex = 0;
-  @Output() tabChange = new EventEmitter<number>();
+  tabs = [
+    { label: 'Tab 1', count: 5 },
+    { label: 'Tab 2', count: 10 },
+    { label: 'Tab 3', count: 2 }
+  ];
+
+  activeIndex = 0;
 
   selectTab(index: number) {
     this.activeIndex = index;
-    this.tabChange.emit(index);
   }
 }
